@@ -1,0 +1,70 @@
+
+# ==============================
+# Python Backend
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# React / Vite Frontend
+# ==============================
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# ==============================
+# AI Models and Model Cache
+# ==============================
+models/
+model_cache/
+.cache/
+huggingface_cache/
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+logs/
+temp/
+tmp/
+
+# ==============================
+# IDE and Operating System
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Generated Files
+# ==============================
+*.bak
+*.tmp
